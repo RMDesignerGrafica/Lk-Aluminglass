@@ -1140,3 +1140,90 @@
     }
 }
 
+@media (max-width: 768px) {
+    .section-3 {
+        height: auto;
+        min-height: 0;
+    }
+
+    .section3-texto h1 {
+        margin-bottom: 20px;
+    }
+
+    .section3-imagens {
+        box-sizing: border-box;
+        width: 100%;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        padding: 18px 12px;
+    }
+
+    .section3-imagens > div {
+        display: contents;
+    }
+
+    .section3-imagens img {
+        width: 100%;
+        max-width: 110px;
+        height: 58px;
+        object-fit: contain;
+    }
+
+    .depoimentos {
+        box-sizing: border-box;
+        width: 100%;
+        min-height: 0;
+        margin: 0 auto 24px;
+        padding: 20px 12px;
+        gap: 12px;
+    }
+
+    .depoimentos h1 {
+        margin: 0;
+        text-align: center;
+    }
+
+    .depo-img {
+        box-sizing: border-box;
+        display: grid;
+        width: 100%;
+        max-width: 560px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .depo-img img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        object-fit: contain;
+    }
+
+    .project_models {
+        width: 100%;
+    }
+
+    .project_models .project_navegacao {
+        box-sizing: border-box;
+        display: grid;
+        width: 100%;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+        margin: 0;
+        padding: 0 12px;
+    }
+
+    .project_models .project_navegacao li {
+        min-width: 0;
+        padding: 8px 4px;
+        font-size: clamp(8px, 2.2vw, 12px);
+        line-height: 1.2;
+        text-align: center;
+    }
+}
+
