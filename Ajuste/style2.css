@@ -475,7 +475,7 @@ body {
 }
 
 .acm2-conteudo h1 {
-    margin: 0 0 18px;
+    margin: 0 0 28px;
     color: #fff;
     text-align: left;
     font-size: clamp(28px, 3vw, 42px);

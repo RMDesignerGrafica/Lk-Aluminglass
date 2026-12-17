@@ -264,13 +264,16 @@
 
     .section3-texto {
         display: flex;
+        box-sizing: border-box;
         width: 100%;
-        gap: 14px;
+        height: auto;
+        min-height: 0;
+        gap: 8px;
         padding: 18px 14px;
     }
 
     #nossos-clientes .section3-texto h1 {
-        margin: 0 0 22px;
+        margin: 0 0 8px;
         font-size: 23px;
     }
 
@@ -290,6 +293,10 @@
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 6px;
         padding: 16px 12px;
+    }
+
+    .section3-imagens > div {
+        display: contents;
     }
 
     .section3-imagens img {
@@ -472,6 +479,10 @@
         font-size: 27px;
         line-height: 1.2;
         text-align: left;
+    }
+
+    #sobre-nos .acm2-conteudo h1 {
+        margin-bottom: 28px;
     }
 
     .acm2-conteudo h3 {

@@ -914,8 +914,8 @@
         margin-top: 0;
     }
 
-    .acm2-conteudo h1 {
-        margin-bottom: 12px;
+    #sobre-nos .acm2-conteudo h1 {
+        margin-bottom: 28px;
     }
 
     .acm2-conteudo p,
@@ -1068,6 +1068,30 @@
     }
 }
 
+@media (min-width: 769px) and (max-width: 1024px) {
+    .depo-img {
+        box-sizing: border-box;
+        display: grid;
+        width: 100%;
+        max-width: 560px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-items: center;
+        gap: 12px;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .depo-img img {
+        display: block;
+        width: 100%;
+        max-width: 220px;
+        height: auto;
+        margin: 0;
+        padding: 0;
+        object-fit: contain;
+    }
+}
+
 @media (max-width: 480px) {
     .section3-imagens {
         grid-template-columns: minmax(0, 1fr);
@@ -1147,7 +1171,15 @@
     }
 
     .section3-texto h1 {
-        margin-bottom: 20px;
+        margin: 0 0 8px;
+    }
+
+    .section3-texto {
+        box-sizing: border-box;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        gap: 8px;
     }
 
     .section3-imagens {
